@@ -1,0 +1,6 @@
+@TradeCoop.Api_HostAddress = http://localhost:5240
+
+GET {{TradeCoop.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

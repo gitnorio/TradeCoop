@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+
+# User secrets
+appsettings.Development.json
+
+# Visual Studio
+.vs/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
